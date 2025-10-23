@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Recyclr</string>
+    //client IDs
+    <string name="web_client_id">909025540028-bf8iqamp3nrjurdca1ssku2ip5mp38k8.apps.googleusercontent.com</string>
+    <!-- ShopScreen -->
+    <string name="redeem">Redeem</string>
+</resources>
